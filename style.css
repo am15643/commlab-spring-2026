@@ -1,0 +1,132 @@
+
+
+a{
+    font-size: 3em;
+    background-color: gainsboro;
+}
+
+h1{
+    color: azure;
+    font-size: 5em;
+    text-shadow: 3px 3px #000000;
+}
+
+img{
+    width: 700px;
+    
+}
+
+video{
+    width: 700px;
+    height: 400px;
+}
+
+.koszones{
+    text-align: justify;
+    font-size: 2em;
+    width: 80%;
+    position: relative;
+}
+
+
+#crew-container{
+    text-align: right;
+}
+
+#about-container{
+    text-align: right;
+}
+
+#video-container{
+    text-align: right;
+}
+
+#actualfilm{
+    text-align: center;
+}
+
+#filmtitle{
+    text-align: center;
+}
+
+h2{
+    font-size: 3em;
+    color: azure;
+    text-shadow: 3px 3px #000000;
+}
+
+#indextitle{
+    color: azure;
+    text-align: right;
+    text-shadow: 3px 3px #000000;
+    width: 500px
+}
+
+#abouttitle{
+    text-align: center;
+
+}
+
+#sexton{
+    width: 800px;
+    height: 400px;
+}
+
+#stairs{
+    width: 800px;
+    height: 400px;
+
+}
+
+#stairs-container{
+    text-align: center;
+}
+
+p{
+    font-size: 2em;
+    color: azure;
+    text-shadow: 2px 2px #000000;
+}
+
+.hidden{
+    display: none;
+}
+
+#crewtitle {
+    text-align: center;
+    color: azure;
+}
+
+.flex-container{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.sideimg{
+    width: 700px;
+    height: 500px;
+}
+
+pre{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2em;
+    color: azure;
+    text-shadow: 3px 3px #000000;
+    text-align: center;
+}
+
+#making{
+    text-align: center;
+}
+
+body{
+  background-image: url('shelf.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  margin-left: 500px;
+  margin-right: 500px;
+}
+
